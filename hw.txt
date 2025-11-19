@@ -1,0 +1,6 @@
+write a web page that will take a txt file as an input. The file should have a sentence.
+Your program should read the file and it should call an end point. 
+he end point should count how many vowels and consonants the file contains. 
+return the value back to the front end and display it.
+in the same page, create three input field that will take the weight in pounds, 
+feet and inches. Display the BMI in the front end.

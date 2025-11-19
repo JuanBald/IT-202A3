@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/fileCounter" method="post" enctype="multipart/form-data">
+        <label for="myFile">Select a file:</label>
+        <input type="file" name="uploadedFile">
+        <input type="submit" value="Upload File">
+    </form>
+    <form action="/BMICalculation" method="post">
+        <label for="Weight">Weight:</label>
+        <input type="number"  name="Weight">
+        <br>
+         <label for="Height">Height:</label>
+        <input type="number" name="Height">
+        <br>
+         <label for="Inches">Inches:</label>
+        <input type="number"  name="Inches">
+
+        <input type="submit" value="Calculate">
+    </form>
+
+    
+</body>
+</html>
